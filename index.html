@@ -76,13 +76,13 @@
     <p class="meta">
       <strong>App Name:</strong> Vedic Panchang<br />
       <strong>Package ID:</strong> com.vedicpanchang.app<br />
-      <strong>Last Updated:</strong> November 26, 2026<br />
+      <strong>Last Updated:</strong> December 20, 2026<br />
       <strong>Support Email:</strong> <a href="mailto:contact.future.m@gmail.com">contact.future.m@gmail.com</a>
     </p>
 
     <p>
       This Privacy Policy explains how <strong>Vedic Panchang</strong> handles information when you use our mobile application.
-      We respect your privacy and built this application to work offline without requiring any account registration or login.
+      Core Panchang, Kundali, Matchmaking, Rashifal, and Aarti features work offline without requiring any account registration or login.
     </p>
 
     <h2>1. Information Stored on Your Device (Local Storage)</h2>
@@ -98,18 +98,28 @@
 
     <h2>2. App Permissions</h2>
     <ul>
-      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used only if you enable the optional daily morning Panchang alert (7:00 AM) or Ekadashi reminders on your device.</li>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used only if you enable the optional daily morning Panchang alert (7:00 AM), festival alerts, or Ekadashi reminders on your device.</li>
       <li><strong>Receive Boot Completed &amp; Vibration:</strong> Used solely to keep your local scheduled Panchang reminders active after a device restart.</li>
+      <li><strong>Camera &amp; Photo Library:</strong> Requested only when you choose to capture or pick a palm photo for optional AI Palmistry analysis.</li>
+      <li><strong>Advertising ID (<code>AD_ID</code>):</strong> Used by Google AdMob to serve and measure ads in compliance with Google Play policies.</li>
     </ul>
 
-    <h2>3. Advertising &amp; Third-Party Services (Future Ad-Supported Releases)</h2>
+    <h2>3. Advertising &amp; Third-Party Services</h2>
     <p>
-      Version 1.0.0 is released ad-free. In future updates or ad-supported versions where <strong>Google AdMob</strong> is enabled to keep the app free,
+      To keep <strong>Vedic Panchang</strong> free, the app integrates <strong>Google AdMob</strong> (adaptive banner, native, app open, and optional rewarded video ads).
       Google AdMob may automatically process standard non-personal device signals—such as Google Advertising ID (AAID/IDFA), IP address, app interactions,
       and crash/performance diagnostics—in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>
       and <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob's Partner Policies</a>.
       You can reset or limit personalized ads anytime through your Android or iOS device settings.
     </p>
+    <p>
+      <strong>Optional Online Features:</strong>
+    </p>
+    <ul>
+      <li><strong>AI Palmistry (Firebase AI Logic / Google Gemini):</strong> When you explicitly tap to analyze a palm photo, only that selected image is sent to Google Gemini via Firebase AI Logic to generate the reading. Results are cached locally on your device.</li>
+      <li><strong>Firebase Remote Config:</strong> Used to deliver non-personal app configuration flags (such as supported AI model lists and ad feature switches).</li>
+      <li><strong>Online Location Search (OpenStreetMap Nominatim):</strong> Used only when a place is not found in the built-in offline city list to look up latitude/longitude coordinates.</li>
+    </ul>
 
     <h2>4. Data Retention &amp; Deletion</h2>
     <p>

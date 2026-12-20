@@ -1,4 +1,1 @@
-# Future Google AdMob app-ads.txt file.
-# When you link Vedic Panchang to Google AdMob, replace this file with the exact
-# line shown in your AdMob dashboard (Apps -> View all apps -> app-ads.txt):
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-3318764947778519, DIRECT, f08c47fec0942fa0
